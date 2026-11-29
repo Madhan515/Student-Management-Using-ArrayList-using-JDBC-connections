@@ -1,0 +1,58 @@
+package StudentArrayListManagement;
+
+public class Student {
+
+    private int studentId;
+    private String studentName;
+    private String department;
+    private int age;
+    private double marks;
+
+    public Student(int studentId, String studentName,
+                   String department, int age, double marks) {
+
+        this.studentId = studentId;
+        this.studentName = studentName;
+        this.department = department;
+        this.age = age;
+        this.marks = marks;
+    }
+
+    // Getters
+    public int getStudentId() {
+        return studentId;
+    }
+
+    public String getStudentName() {
+        return studentName;
+    }
+
+    public String getDepartment() {
+        return department;
+    }
+
+    public int getAge() {
+        return age;
+    }
+
+    public double getMarks() {
+        return marks;
+    }
+
+    // Setter
+    public void setMarks(double marks) {
+        this.marks = marks;
+    }
+
+    // Display student details
+    public void displayDetails() {
+
+        System.out.println("Student ID: " + studentId);
+        System.out.println("Student Name: " + studentName);
+        System.out.println("Department: " + department);
+        System.out.println("Age: " + age);
+        System.out.println("Marks: " + marks);
+
+        System.out.println("-------------------------");
+    }
+}
